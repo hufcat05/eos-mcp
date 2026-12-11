@@ -1,0 +1,1301 @@
+[
+ {
+  "section": "setup: repatch the bar on chan 96"
+ },
+ {
+  "address": "/eos/out/user",
+  "params": [
+   2
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue/text",
+  "params": [
+   " 0.0 100%"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Int&Color MSpeed  [311]",
+   3,
+   311.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Color Mix  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": []
+ },
+ {
+  "address": "/eos/out/active/cue",
+  "params": [
+   1.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue",
+  "params": [
+   1.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue/text",
+  "params": [
+   " 0.0 100%"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Address 8601 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Address 8601 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "White  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "Hue  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "Saturation  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/8",
+  "params": [
+   "Color Mix  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/9",
+  "params": [
+   "Int&Color MSpeed  [311]",
+   3,
+   311.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   54.08761978149414,
+   35.35258102416992
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue",
+  "params": [
+   1.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue",
+  "params": [
+   1.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/cue/text",
+  "params": [
+   " 0.0 100%"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/8",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/9",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": []
+ },
+ {
+  "section": "A1: Cell 1 on a DIMMER (chan 1) \u2014 the detection test"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 1 Cell 1  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 1 Cell 1  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "section": "A2: Cell 1 on a MOVER (chan 12, Mac Aura)"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 12 Cell 1  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 12 Cell 1  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "section": "B: cell bounds on the 18-cell bar"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 18 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 18 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [100] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8675"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [100]",
+   1,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "White  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "Hue  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "Saturation  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   54.08761978149414,
+   35.35258102416992
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 19  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 19  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": []
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 25  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 25  Error : Channel List is Empty#",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Color Mix  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Int&Color MSpeed  [311]",
+   3,
+   311.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "section": "C: cell RANGE selection text"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 Thru 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 Thru 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [100] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8611"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [100]",
+   1,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "White  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "Hue  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "Saturation  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   54.08761978149414,
+   35.35258102416992
+  ]
+ },
+ {
+  "section": "D: per-cell COLOR \u2014 cell 3 red, cell 1 blue, then select each"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 @ 30 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 @ 30 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [30] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8615"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [30]",
+   1,
+   30.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Red 100 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Red 100 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Green 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Green 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   345.3833923339844,
+   47.94770050048828
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Blue 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 Blue 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   17.56266975402832,
+   75.54676818847656
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 @ 10 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 @ 10 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [10] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8607"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [10]",
+   1,
+   10.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   54.08761978149414,
+   35.35258102416992
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Red 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Red 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   138.56692504882812,
+   43.8169059753418
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Green 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Green 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "Green  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   247.87403869628906,
+   24.599531173706055
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Blue 100 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Blue 100 #",
+   0
+  ]
+ },
+ {
+  "section": "D-select: Cell 1 (expect its own color)"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "section": "D-select: Cell 3 (expect its own color)"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [30] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8615"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [30]",
+   1,
+   30.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   17.56266975402832,
+   75.54676818847656
+  ]
+ },
+ {
+  "section": "cleanup"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8607"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "Red  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "Blue  [100]",
+   3,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": [
+   247.87403869628906,
+   24.599531173706055
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/8",
+  "params": [
+   "Color Mix  [0]",
+   3,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/9",
+  "params": [
+   "Int&Color MSpeed  [311]",
+   3,
+   311.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/2",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/3",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/4",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/5",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/6",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/7",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/8",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/9",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/color/hs",
+  "params": []
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ }
+]

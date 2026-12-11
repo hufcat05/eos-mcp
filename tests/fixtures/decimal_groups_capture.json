@@ -1,0 +1,171 @@
+[
+ {
+  "address": "/eos/out/get/group/count",
+  "params": [
+   8
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/1/list/0/3",
+  "params": [
+   0,
+   "1BABF846-7289-48F8-B72D-E7760AA476F7",
+   "Conventionals"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/1/channels/list/0/3",
+  "params": [
+   0,
+   "1BABF846-7289-48F8-B72D-E7760AA476F7",
+   "1-4"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/5/list/0/3",
+  "params": [
+   1,
+   "7A66460E-6C0A-4868-BE61-9F13D80FF6FE",
+   "Movers"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/5/channels/list/0/3",
+  "params": [
+   1,
+   "7A66460E-6C0A-4868-BE61-9F13D80FF6FE",
+   "10-13"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/6/list/0/3",
+  "params": [
+   2,
+   "64219E7B-A508-438E-94C6-14782B5EB7B4",
+   "Strips"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/6/channels/list/0/3",
+  "params": [
+   2,
+   "64219E7B-A508-438E-94C6-14782B5EB7B4",
+   "21-23"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/9/list/0/3",
+  "params": [
+   3,
+   "AFF14667-F216-4FF0-99C3-5D9FD6B22424",
+   "Mixed"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/9/channels/list/0/6",
+  "params": [
+   3,
+   "AFF14667-F216-4FF0-99C3-5D9FD6B22424",
+   1,
+   5,
+   10,
+   21
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97/list/0/3",
+  "params": [
+   4,
+   "9A454C92-0824-4A8F-B2D7-C8192FB56857",
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97/channels/list/0/3",
+  "params": [
+   4,
+   "9A454C92-0824-4A8F-B2D7-C8192FB56857",
+   "1-2"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.1/list/0/3",
+  "params": [
+   5,
+   "A774AFC3-5F4A-43E8-936A-B74A9B91A240",
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.1/channels/list/0/3",
+  "params": [
+   5,
+   "A774AFC3-5F4A-43E8-936A-B74A9B91A240",
+   1
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.21/list/0/3",
+  "params": [
+   6,
+   "7CD231E6-7155-4A81-9B0B-EC945001A2E1",
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.21/channels/list/0/3",
+  "params": [
+   6,
+   "7CD231E6-7155-4A81-9B0B-EC945001A2E1",
+   2
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.31/list/0/3",
+  "params": [
+   7,
+   "6E979DE0-1292-486A-95C4-B3DAC9648D80",
+   "Probe_Third"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.31/channels/list/0/3",
+  "params": [
+   7,
+   "6E979DE0-1292-486A-95C4-B3DAC9648D80",
+   "1-3"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.21/list/0/3",
+  "params": [
+   -1,
+   "7CD231E6-7155-4A81-9B0B-EC945001A2E1",
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.21/channels/list/0/3",
+  "params": [
+   -1,
+   "7CD231E6-7155-4A81-9B0B-EC945001A2E1",
+   2
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.31/list/0/3",
+  "params": [
+   -1,
+   "6E979DE0-1292-486A-95C4-B3DAC9648D80",
+   "Probe_Third"
+  ]
+ },
+ {
+  "address": "/eos/out/get/group/97.31/channels/list/0/3",
+  "params": [
+   -1,
+   "6E979DE0-1292-486A-95C4-B3DAC9648D80",
+   "1-3"
+  ]
+ }
+]

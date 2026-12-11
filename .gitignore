@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+.installed.cfg
+pip-wheel-metadata/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS / editor
+*~
+*.bak
+
+# Project local
+.eos-mcp-cache/
+*.local.yaml
+*.local.json
+secrets/
+~/.eos-mcp/
+
+# Secrets / auth state — never commit (server.env.example IS tracked)
+.env
+.env.*
+!*.example
+oauth_store.json
+*.oauth_store.json
+
+# OSC capture / fixture work
+tests/fixtures/scratch/
+*.pcap

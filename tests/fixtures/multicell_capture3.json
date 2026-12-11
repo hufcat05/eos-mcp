@@ -1,0 +1,835 @@
+[
+ {
+  "section": "setup: patch bars on 96 + 97"
+ },
+ {
+  "address": "/eos/out/user",
+  "params": [
+   2
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Address 8601 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 96 Address 8601 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 97 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 97 Type Showline SL Bar 660 RGBW 8B 18 Grp MC #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Chan 97 Address 8701 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Chan 97 Address 8701 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8701"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "section": "A: multi-channel cell set \u2014 Chan 96 + 97 Cell 1 Thru 3 At 50"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 + 97 Cell 1 Thru 3 @ 50 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 + 97 Cell 1 Thru 3 @ 50 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96-97  [50] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8607"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [50]",
+   1,
+   50.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [50] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8607"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [50] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8615"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [100] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8619"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [100]",
+   1,
+   100.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 1 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [50] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8707"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [50]",
+   1,
+   50.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 3 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [50] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8715"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 4 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [100] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8719"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [100]",
+   1,
+   100.0
+  ]
+ },
+ {
+  "section": "B: Thru across channels \u2014 Chan 96 Thru 97 Cell 2 At 70"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Thru 97 Cell 2 @ 70 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Thru 97 Cell 2 @ 70 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96-97  [70] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8611"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [70]",
+   1,
+   70.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [70] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8611"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [70] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8711"
+  ]
+ },
+ {
+  "section": "C: master At with cells lit \u2014 Chan 96 At 80, then read"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ 80 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ 80 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [80] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [80]",
+   1,
+   80.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 2 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [70] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8611"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [70]",
+   1,
+   70.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "section": "cleanup: all out, unpatch both"
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8607"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "Intens  [0]",
+   1,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 96 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8601"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 Cell 1 Thru 18 @ 0 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [0] Fixture_Internal_Parts SL_Bar_660_RGBW_8B_18_Grp_Pixel @ 8707"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Chan 97 @ Out #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97  [0] Showline SL_Bar_660_RGBW_8B_18_Grp_MC @ 8701"
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "Shutter Strobe  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "Strobe Duration  [0]",
+   5,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : Patch ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/1",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/10",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/active/wheel/11",
+  "params": [
+   "  [0]",
+   0,
+   0.0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 96 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "96"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 97 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "Patch Channel: Delete Chan 97 #",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   "97"
+  ]
+ },
+ {
+  "address": "/eos/out/user/2/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/cmd",
+  "params": [
+   "LIVE: Cue  94 / 1 : ",
+   0
+  ]
+ },
+ {
+  "address": "/eos/out/active/chan",
+  "params": [
+   ""
+  ]
+ }
+]

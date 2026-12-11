@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hufcat05/eos-mcp/area_map.schema.json",
+  "title": "Eos MCP Area Map",
+  "description": "User-authored map of named stage areas to the channels and groups that light them.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "description": "Schema version. Currently 1.",
+      "default": 1
+    },
+    "units": {
+      "type": "string",
+      "description": "Informational unit label for any coordinates, e.g. 'feet' or 'meters'."
+    },
+    "venue_config": { "$ref": "#/$defs/venue_config" },
+    "areas": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/area" }
+    }
+  },
+  "required": ["areas"],
+  "$defs": {
+    "venue_config": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The venue's spatial frame — what makes directional language meaningful. Optional; maps without it stay valid.",
+      "properties": {
+        "form": {
+          "type": "string",
+          "enum": ["proscenium", "thrust", "round"],
+          "description": "The venue form. 'Left to right' / 'downstage' presume a single audience axis only a proscenium has; declare the form so tools know which world they're in."
+        },
+        "orientation": {
+          "type": "string",
+          "description": "Plain-language plan anchor, e.g. 'top of plan = the north wall, as drawn on the venue magic sheet'."
+        },
+        "plan_edges": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "top": { "type": "string" },
+            "bottom": { "type": "string" },
+            "left": { "type": "string" },
+            "right": { "type": "string" }
+          },
+          "description": "What physically lies beyond each edge of the normalized geometry frame (the frame bbox/polygon coords live in: x 0=left..1=right, y 0=top..1=bottom as drawn). Lets 'sweep toward the north wall' become an axis ordering."
+        },
+        "vantages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "looks_toward": {
+                "type": "string",
+                "enum": ["top", "bottom", "left", "right"],
+                "description": "The plan edge this viewpoint faces, so 'left'/'right' spoken from it map onto plan axes."
+              }
+            }
+          },
+          "description": "Named viewing positions ('booth', 'house center') that directional words may be spoken from."
+        },
+        "contexts": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/context_rule" },
+          "description": "Venue-named programming contexts (show/preshow/intermission/...) scoping which tagged areas participate in BROAD selections. Explicitly named areas always work. Empty = no scoping."
+        },
+        "default_context": {
+          "type": "string",
+          "description": "The context active at session start. Must be a declared context name."
+        }
+      }
+    },
+    "context_rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "include_all": { "type": "boolean", "description": "Everything participates (e.g. intermission)." },
+        "include_tags": { "type": "array", "items": { "type": "string" }, "description": "ONLY areas with one of these tags participate (plus untagged, per include_untagged)." },
+        "exclude_tags": { "type": "array", "items": { "type": "string" }, "description": "Everything EXCEPT areas with one of these tags." },
+        "include_untagged": { "type": "boolean", "default": true, "description": "Whether untagged areas participate when include_tags is used." }
+      }
+    },
+    "area": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Primary area name, e.g. 'DSL', 'DSC', 'E3'."
+        },
+        "description": {
+          "type": "string",
+          "description": "Human-readable description, e.g. 'Down Stage Left'."
+        },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Alternate names that resolve to this area."
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Free-vocabulary role tags, venue-chosen ('performance', 'house', 'architectural', ...). Programming contexts scope broad selections over these; untagged areas participate by default. Elicited during onboarding — never demanded of sheet authors."
+        },
+        "geometry_source": {
+          "type": "string",
+          "description": "Provenance of bbox/polygon: 'magic_sheet' | 'augment3d' | 'described' (coarse, from conversation) | ''. Honesty marker — orderings built on 'described' geometry are approximate."
+        },
+        "channels": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 },
+          "description": "Explicit channels in this area."
+        },
+        "groups": {
+          "type": "array",
+          "items": { "type": "number", "minimum": 1 },
+          "description": "Eos group numbers whose members belong to this area (expanded against the loaded show). May be fractional — decimal sub-groups (e.g. 97.31) are real targets."
+        },
+        "bbox": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "Optional [min_x, min_y, max_x, max_y] in normalized stage coords. Stored for the deferred Augment3D hit-test; not used in v1."
+        },
+        "polygon": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "description": "Optional polygon [[x,y],...] in normalized stage coords. Stored, not used in v1."
+        }
+      }
+    }
+  }
+}

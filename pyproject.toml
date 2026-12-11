@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eos-mcp"
+version = "0.1.0"
+description = "Natural-language control of ETC Eos lighting consoles via MCP"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "hufcat05" }]
+dependencies = [
+    # <2: the server is written against the 1.x FastMCP API; SDK 2.0 removes
+    # mcp.server.fastmcp (migration is its own task, not a version bump)
+    "mcp>=1.27,<2",
+    # <1.10.3: 1.10.3 rewrote AsyncTCPClient.receive() to keep reading until its
+    # timeout (30s default) or EOF before returning anything, so every console
+    # reply arrives ~30s late and ping/queries time out (found 2026-12-11: a
+    # fresh install failed 124 tests; 1.10.2 passes). Lift only after re-testing.
+    "python-osc>=1.9,<1.10.3",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "pyyaml>=6.0",
+    "anyio>=4.3",
+]
+
+[project.optional-dependencies]
+script = ["pdfplumber>=0.11"]
+http = ["uvicorn>=0.30", "authlib>=1.3", "cryptography>=42"]
+dev = [
+    "httpx>=0.27",  # test_auth_* import it directly; don't rely on mcp's transitive
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+eos-mcp-stdio = "eos_mcp.transports.stdio_main:main"
+eos-mcp-http = "eos_mcp.transports.http_main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PL"]
+ignore = [
+    "PLR0913",  # too many arguments
+    "PLR0917",  # too many positional arguments (same class as PLR0913: MCP
+                # tool signatures are wide by design; stabilized in ruff 0.16)
+    "PLR0911",  # too many return statements (dispatch tables)
+    "PLR0912",  # too many branches (dispatch tables)
+    "PLR0915",  # too many statements (tool-registration functions)
+    "PLR2004",  # magic value in comparison (noisy in tests)
+    "PLC0415",  # import outside top-level (we lazy-import to break cycles)
+    "PLW0603",  # global statement (we use it deliberately for state)
+    "SIM105",  # contextlib.suppress is less readable than try/except/pass
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+# scripts/ are quick diagnostics/smokes — allow terse one-liners.
+"scripts/*" = ["E501", "E702"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true

@@ -1,0 +1,89 @@
+# Eos MCP area map — maps named stage regions to channels/groups.
+#
+# This is the authoritative source for spatial language. When you say
+# "warm wash in DSC", the MCP looks up "DSC" here to learn which channels
+# that means. Copy this file, edit it for your rig, and either:
+#   - point the server at it with EOS_MCP_AREA_MAP_PATH, or
+#   - call the load_area_map tool, or
+#   - rely on auto-load (the server loads this example by default).
+#
+# Areas list explicit `channels` and/or `groups` (group members are
+# expanded against the loaded show). `aliases` give alternate names.
+#
+# Tuned to the bundled test_theater rig:
+#   chans 1-4  dimmers (front wash)   group 1 "Conventionals"
+#   chan 5     LED profile            "Lustr DSC"
+#   chans 10-13 MAC Auras (movers)    group 5 "Movers"
+#   chans 21-23 ColorSource strips    group 6 "Strips"
+#
+# NOTE: areas encode where fixtures *point* on your stage — adjust these
+# to your real focus. This is a sensible starting layout, not ground truth.
+#
+# Building the map for a REAL venue (groups-first, optional geometry from a
+# magic-sheet XML export, declaring the venue's frame): docs/venue-setup.md.
+# Areas may also carry optional `polygon` / `bbox` geometry in normalized
+# [0,1] coords (see the schema) — per-venue maps live OUTSIDE the repo,
+# under ~/.eos-mcp/, never committed.
+
+version: 1
+units: feet
+
+# The venue's spatial frame — declare it so directional language ("left to
+# right", "toward the back wall") means something. All fields optional; in
+# a proscenium the conventions mostly carry, but in thrust or the round
+# nothing is anchored until you declare it. update_area_map PRESERVES this
+# block (structured fields survive rewrites; comments do not — durable
+# venue facts belong here, not in comments).
+venue_config:
+  form: proscenium            # proscenium | thrust | round
+  orientation: "top of plan = upstage (the back wall); audience below the bottom edge"
+  plan_edges:                 # what lies beyond each edge of the geometry frame
+    top: back wall
+    bottom: audience
+    # the plan is drawn from the house, so house-left is the ACTORS'
+    # stage right — precisely the confusion this block exists to settle
+    left: stage right wing
+    right: stage left wing
+  vantages:
+    - name: house             # "left" spoken from the house
+      looks_toward: top
+  # Programming contexts: which TAGGED areas participate in broad requests
+  # ("lights up everywhere", washes, sweeps). Venue-named; explicitly
+  # naming an area always works regardless. Omit entirely for no scoping.
+  contexts:
+    show:
+      exclude_tags: [house]   # a show wash never drags the house along
+    intermission:
+      include_all: true       # intervals may touch everything
+  default_context: show
+
+areas:
+  - name: DSL
+    description: Down Stage Left (front wash)
+    aliases: [downstage-left, down left]
+    channels: [1, 2]
+
+  - name: DSR
+    description: Down Stage Right (front wash)
+    aliases: [downstage-right, down right]
+    channels: [3, 4]
+
+  - name: DSC
+    description: Down Stage Center (LED special)
+    aliases: [downstage-center, down center]
+    channels: [5]
+
+  - name: USR
+    description: Up Stage Right (the moving lights)
+    aliases: [upstage-right, up right, movers]
+    groups: [5]          # group 5 "Movers" = MAC Auras 10-13
+
+  - name: Cyc
+    description: Cyclorama / back wall (LED strips)
+    aliases: [cyclorama, backdrop, cyc wash]
+    groups: [6]          # group 6 "Strips" = ColorSource 21-23
+
+  - name: E3
+    description: Sample apron area (LED + nearest mover)
+    aliases: ["Area 3", apron]
+    channels: [5, 10]
